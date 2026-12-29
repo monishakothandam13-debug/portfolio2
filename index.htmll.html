@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>monisha| Portfolio &amp; Achievements</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #f8fafc;
+      color: #1e293b;
+      line-height: 1.65;
+    }
+
+    header {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 1rem 5%;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+    }
+
+    header h1 {
+      font-size: 1.25rem;
+      letter-spacing: 0.3px;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      font-size: 0.92rem;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 4.5rem 5% 4rem;
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+      color: #ffffff;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.18);
+      color: #7dd3fc;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .hero h2 {
+      font-size: 2.3rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .hero .role {
+      font-size: 1.15rem;
+      color: #7dd3fc;
+      font-weight: 600;
+      margin-bottom: 0.8rem;
+    }
+
+    .hero p {
+      font-size: 1rem;
+      color: #e2e8f0;
+      max-width: 650px;
+      margin: 0 auto 1.8rem;
+    }
+
+    .cta-group {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #38bdf8;
+      color: #0f172a;
+      padding: 0.72rem 1.4rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: #ffffff;
+      border: 1.5px solid #94a3b8;
+    }
+
+    .btn-outline:hover {
+      border-color: #38bdf8;
+      color: #38bdf8;
+    }
+
+    .highlights {
+      max-width: 960px;
+      margin: -2rem auto 0;
+      padding: 0 5%;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 1rem;
+    }
+
+    .stat-box {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.3rem 1rem;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06);
+    }
+
+    .stat-box strong {
+      display: block;
+      font-size: 1.8rem;
+      color: #0284c7;
+      line-height: 1.2;
+    }
+
+    .stat-box span {
+      font-size: 0.9rem;
+      color: #475569;
+    }
+
+    section {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 3.4rem 5% 0;
+    }
+
+    section h3 {
+      font-size: 1.55rem;
+      margin-bottom: 1.2rem;
+      color: #0f172a;
+      border-bottom: 3px solid #38bdf8;
+      display: inline-block;
+      padding-bottom: 0.25rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.1rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 10px;
+      padding: 1.35rem;
+      box-shadow: 0 2px 6px rgba(15, 23, 42, 0.04);
+    }
+
+    .card h4 {
+      color: #0f172a;
+      margin-bottom: 0.35rem;
+      font-size: 1.05rem;
+    }
+
+    .card .meta {
+      font-size: 0.85rem;
+      color: #0284c7;
+      font-weight: 600;
+      margin-bottom: 0.55rem;
+    }
+
+    .card p {
+      font-size: 0.94rem;
+      color: #475569;
+      margin-bottom: 0.65rem;
+    }
+
+    .card a {
+      color: #0284c7;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    .skill {
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 0.45rem 1rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+
+    .hire-box {
+      background: #0f172a;
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 2.2rem 1.8rem;
+      margin: 3.4rem auto 3rem;
+      max-width: 960px;
+      width: 90%;
+      text-align: center;
+    }
+
+    .hire-box h3 {
+      color: #ffffff;
+      border: none;
+      margin-bottom: 0.6rem;
+      font-size: 1.6rem;
+    }
+
+    .hire-box p {
+      color: #cbd5e1;
+      max-width: 600px;
+      margin: 0 auto 1.4rem;
+    }
+
+    .contact-links {
+      margin-top: 1.2rem;
+      font-size: 0.95rem;
+      color: #cbd5e1;
+    }
+
+    .contact-links a {
+      color: #7dd3fc;
+      text-decoration: none;
+      margin: 0 0.6rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.4rem;
+      background: #e2e8f0;
+      color: #334155;
+      font-size: 0.88rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Your Name</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Hire Me</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <span class="badge">Open to Work &bull; Immediate Joiner</span>
+    <h2>Hi, I'm Your Name</h2>
+    <p class="role">Software / Web Developer &bull; Problem Solver</p>
+    <p>
+      Results-driven developer based in Tamil Nadu, India. I build fast, reliable web applications and deliver measurable impact from day one.
+    </p>
+    <div class="cta-group">
+      <a href="mailto:yourmail@https://example.com" class="btn">Hire Me</a>
+      <a href="#achievements" class="btn btn-outline">View Achievements</a>
+    </div>
+  </div>
+
+  <div class="highlights">
+    <div class="stat-box">
+      <strong>15+</strong>
+      <span>Projects Completed</span>
+    </div>
+    <div class="stat-box">
+      <strong>5+</strong>
+      <span>Certifications Earned</span>
+    </div>
+    <div class="stat-box">
+      <strong>3</strong>
+      <span>Awards &amp; Hackathons</span>
+    </div>
+    <div class="stat-box">
+      <strong>100%</strong>
+      <span>On-Time Delivery</span>
+    </div>
+  </div>
+
+  <section id="about">
+    <h3>About Me</h3>
+    <div class="card">
+      <p>
+        I am a dedicated developer who enjoys turning real-world business problems into clean, easy-to-use software. I learn new tools quickly, collaborate well with teams, and focus on writing maintainable code that saves time and improves user experience.
+      </p>
+      <p>
+        <strong>Education:</strong> B.E. / B.Sc. in Computer Science (Your College Name, Year) &nbsp;|&nbsp; <strong>Location:</strong> Chennai / Tamil Nadu, India (Open to Remote &amp; Relocation)
+      </p>
+    </div>
+  </section>
+
+  <section id="achievements">
+    <h3>Key Achievements &amp; Certifications</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="meta">Award &bull; 2026</div>
+        <h4>1st Place &ndash; College / Regional Hackathon</h4>
+        <p>Built a working prototype in 24 hours that solved a real workflow problem among 40+ participating teams.</p>
+      </div>
+      <div class="card">
+        <div class="meta">Certification &bull; 2025</div>
+        <h4>Full-Stack Web Development Certificate</h4>
+        <p>Completed hands-on training covering HTML, CSS, JavaScript, backend APIs, databases, and Git deployment.</p>
+      </div>
+      <div class="card">
+        <div class="meta">Milestone &bull; 2025</div>
+        <h4>250+ Coding Problems Solved</h4>
+        <p>Practiced data structures, algorithms, and debugging regularly to write faster and cleaner code.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h3>Technical Skills</h3>
+    <div class="skills-list">
+      <span class="skill">HTML5</span>
+      <span class="skill">CSS3</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">Python</span>
+      <span class="skill">SQL</span>
+      <span class="skill">Git &amp; GitHub</span>
+      <span class="skill">Responsive Design</span>
+      <span class="skill">REST APIs</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h3>Featured Projects</h3>
+    <div class="grid">
+      <div class="card">
+        <div class="meta">HTML &bull; CSS &bull; GitHub Pages</div>
+        <h4>Personal Portfolio Website</h4>
+        <p>Designed and deployed a mobile-friendly portfolio showcasing achievements, skills, and direct hiring links.</p>
+        <a href="https://github.com" target="_blank">View Code &rarr;</a>
+      </div>
+      <div class="card">
+        <div class="meta">JavaScript &bull; LocalStorage</div>
+        <h4>Smart Task &amp; Goal Tracker</h4>
+        <p>Built a daily productivity web app with task priorities, completion tracking, and automatic browser saving.</p>
+        <a href="https://github.com" target="_blank">View Code &rarr;</a>
+      </div>
+      <div class="card">
+        <div class="meta">Python &bull; API Integration</div>
+        <h4>Live Weather &amp; Alert Dashboard</h4>
+        <p>Created a dashboard that fetches real-time city forecasts and highlights extreme weather warnings clearly.</p>
+        <a href="https://github.com" target="_blank">View Code &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="hire-box" id="contact">
+    <h3>Ready to Contribute to Your Team</h3>
+    <p>
+      Looking for a full-time role or internship where I can solve problems and ship quality work. Reach out directly to schedule an interview.
+    </p>
+    <a href="mailto:yourmail@https://example.com" class="btn">Email Me for Opportunities</a>
